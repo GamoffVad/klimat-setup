@@ -11,7 +11,7 @@
 
 <h3 align="center"><a href="../../releases/latest">⬇&nbsp; Скачать программу и руководство</a></h3>
 
-<p align="center"><b><a href="https://github.com/GamoffVad/klimat-setup/releases/download/android-v0.1.0/Klimat-Android-0.1.0.apk">Скачать «Климат» для Android (APK)</a></b> · <a href="https://github.com/GamoffVad/klimat-setup/releases/tag/android-v0.1.0">Предварительная версия 0.1.0 и установка</a></p>
+<p align="center"><b><a href="https://github.com/GamoffVad/klimat-setup/releases/download/android-v0.1.1/Klimat-Android-0.1.1.apk">Скачать «Климат» для Android (APK)</a></b> · <a href="https://github.com/GamoffVad/klimat-setup/releases/tag/android-v0.1.1">Предварительная версия 0.1.1 и установка</a></p>
 
 <p align="center">
   <a href="#установка">Установка</a> ·
